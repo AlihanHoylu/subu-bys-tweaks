@@ -4,8 +4,7 @@
 
 <br/>
 
-[![Stars](https://img.shields.io/github/stars/alihanhoylu/subu-bys-extensions?style=for-the-badge&color=e94560&labelColor=1a1a2e)](https://github.com/alihanhoylu/subu-bys-extensions/stargazers)
-[![Forks](https://img.shields.io/github/forks/alihanhoylu/subu-bys-extensions?style=for-the-badge&color=0f3460&labelColor=1a1a2e)](https://github.com/alihanhoylu/subu-bys-extensions/forks)
+[![Stars](https://img.shields.io/github/stars/alihanhoylu/subu-bys-extensions?style=for-the-badge&color=e94560&labelColor=1a1a2e)](https://github.com/AlihanHoylu/subu-bys-tweaks/stargazers)
 [![License](https://img.shields.io/badge/Lisans-MIT-e94560?style=for-the-badge&labelColor=1a1a2e)](LICENSE)
 [![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e)](https://developer.chrome.com/docs/extensions/)
 
@@ -149,6 +148,6 @@ Her yıldız geliştirmeye devam etmemi sağlıyor. 🙏
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=120&section=footer" />
 
-**Sakarya Uygulamalı Bilimler Üniversitesi öğrencileri için sevgiyle yapıldı ❤️**
+**Sakarya Uygulamalı Bilimler Üniversitesi öğrencileri için yapıldı ❤️**
 
 </div>
