@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "SUBU BYS Not Ortalamasını Gizle",
+  "version": "1.0",
+  "description": "BYS ana sayfasındaki yarıyıl not ortalaması grafiğini gizler.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Not Ortalaması Görünürlüğü"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://ogrenci.bys.subu.edu.tr/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

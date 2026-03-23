@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SUBU BYS Profil Fotoğrafı",
+  "version": "1.0",
+  "description": "BYS portalındaki profil fotoğrafını özelleştirme veya kaldırma imkanı sağlar.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Profil Fotoğrafı Ayarları"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://main.bys.subu.edu.tr/*",
+        "https://ogrenci.bys.subu.edu.tr/*",
+        "https://mezun.bys.subu.edu.tr/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

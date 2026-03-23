@@ -1,0 +1,38 @@
+i.feather.icon-user.task-icon2.heart-badge {
+    width: 34px !important;
+    height: 34px !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    font-size: 34px !important;
+    line-height: 34px !important;
+    color: rgb(211,79,155) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    vertical-align: middle;
+    margin: 0 4px 0 -1.75px;
+    overflow: visible;
+    float: left;
+    top: -4px;
+  }
+
+  i.feather.icon-user.task-icon2.heart-badge::before {
+    content: "♥";
+    font-style: normal;
+    font-size: 34px;
+    line-height: 1;
+    color: rgb(211,79,155);
+    display: inline-block;
+    transition: transform 0.2s ease, filter 0.2s ease;
+    filter: drop-shadow(0px 2px 4px rgba(211,79,155,0.5));
+  }
+
+  i.feather.icon-user.task-icon2.heart-badge:hover::before {
+    transform: scale(1.35);
+    filter: drop-shadow(0px 4px 8px rgba(211,79,155,0.7));
+  }
+
+  i.feather.icon-user.task-icon2.heart-badge::after {
+    display: none;
+  }

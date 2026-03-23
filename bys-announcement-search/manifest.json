@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "SUBU BYS Duyuru Arama",
+  "version": "1.0",
+  "description": "BYS duyuru listesine arama çubuğu ekler.",
+  "content_scripts": [
+    {
+      "matches": ["https://ogrenci.bys.subu.edu.tr/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

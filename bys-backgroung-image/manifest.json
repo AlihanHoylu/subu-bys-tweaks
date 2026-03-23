@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "SUBU BYS Arka Plan Fotoğrafı",
+  "version": "1.0",
+  "description": "BYS portalı giriş ekranı arkaplan fotoğrafını özelleştirme imkanı sağlar.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Arka Plan Ayarları"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://bys.subu.edu.tr/*", "https://ogrenci.bys.subu.edu.tr/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

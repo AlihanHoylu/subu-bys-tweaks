@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profil Fotoğrafı Ayarları</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      width: 280px;
+      padding: 16px;
+      margin: 0;
+    }
+    h2 { margin: 0 0 14px; font-size: 15px; }
+
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .option:hover { background: #f5f5f5; }
+    .option input[type="radio"] { margin: 0; cursor: pointer; }
+
+    #customPanel {
+      display: none;
+      margin-top: 4px;
+      margin-bottom: 8px;
+    }
+    #customPanel.visible { display: block; }
+
+    label.field-label { display: block; font-size: 12px; color: #555; margin-bottom: 4px; }
+    input[type="text"] {
+      width: 100%;
+      padding: 6px 8px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .preview-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 10px 0;
+    }
+    #preview {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #ddd;
+    }
+    #preview.hidden { display: none; }
+    .preview-placeholder {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #999;
+      border: 2px dashed #ccc;
+    }
+
+    .buttons { display: flex; gap: 8px; margin-top: 4px; }
+    button {
+      flex: 1;
+      padding: 7px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    #saveBtn { background: #1a73e8; color: #fff; }
+    #saveBtn:hover { background: #1558b0; }
+    #resetBtn { background: #f1f3f4; color: #333; }
+    #resetBtn:hover { background: #e0e0e0; }
+    #statusEl { font-size: 12px; color: green; margin-top: 8px; min-height: 16px; }
+  </style>
+</head>
+<body>
+  <h2>Profil Fotoğrafı</h2>
+
+  <label class="option">
+    <input type="radio" name="mode" value="default" checked />
+    Varsayılan (BYS fotoğrafı)
+  </label>
+
+  <label class="option">
+    <input type="radio" name="mode" value="custom" />
+    Özel fotoğraf (URL)
+  </label>
+
+  <div id="customPanel">
+    <label class="field-label" for="urlInput">Fotoğraf URL'si</label>
+    <input type="text" id="urlInput" placeholder="https://example.com/photo.jpg" />
+  </div>
+
+  <label class="option">
+    <input type="radio" name="mode" value="remove" />
+    Fotoğrafı kaldır
+  </label>
+
+  <div class="preview-wrap">
+    <img id="preview" src="" alt="Önizleme" />
+    <div class="preview-placeholder" id="placeholder">Fotoğraf yok</div>
+  </div>
+
+  <div class="buttons">
+    <button id="saveBtn">Kaydet</button>
+    <button id="resetBtn">Varsayılan</button>
+  </div>
+  <div id="statusEl"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
